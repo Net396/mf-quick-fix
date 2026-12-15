@@ -2,6 +2,7 @@
 
 Cheerful and slightly oblivious: the fix shipped, it just
 needed the whole system rewritten and the confidence too.
+Cheerful delivery, catastrophic scope: that is the joke.
 """
 import os
 
